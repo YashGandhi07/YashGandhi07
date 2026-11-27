@@ -2,7 +2,7 @@
 
 I'm a **Software Engineering student at the University of Guelph** (AI specialization, Accounting minor) who builds AI systems that run fast and hold up in the real world: computer vision that answers in milliseconds, forecasting models that don't cheat on their own data, and the backends that serve them.
 
-Right now I'm building **AETHER-X**, a C++ and GPU-accelerated ML engine, and I'm **open to software / ML engineering internships**.
+Right now I'm building **AETHER-X**, a high-performance AI systems lab in C++20 with a FastAPI and PostgreSQL backend (CUDA kernels next), and I'm **open to software / ML engineering internships**.
 
 More about me on my [personal website](https://yashgandhiportfoliowebsite.ca).
 
@@ -43,9 +43,9 @@ More about me on my [personal website](https://yashgandhiportfoliowebsite.ca).
     </td>
     <td>
       <h3>AETHER-X <sub><code>🔨 in progress</code></sub></h3>
-      AI/ML, GPU optimization and C++ systems engineering: a C++20 benchmark engine with a FastAPI backend and benchmark history stored in PostgreSQL.
+      A C++20 benchmark engine where every result is verified against a reference, exposed through a FastAPI backend with run history stored in PostgreSQL. GPU kernels are the next milestone.
       <br /><br />
-      <code>C++20</code>&nbsp; <code>GPU</code>&nbsp; <code>FastAPI</code>&nbsp; <code>PostgreSQL</code>
+      <code>C++20</code>&nbsp; <code>CUDA (next)</code>&nbsp; <code>FastAPI</code>&nbsp; <code>PostgreSQL</code>
       <br /><br />
       <a href="https://github.com/YashGandhi07/AETHER-X"><b>View project →</b></a>
     </td>
