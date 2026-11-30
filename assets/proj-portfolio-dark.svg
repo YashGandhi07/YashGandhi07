@@ -19,7 +19,7 @@
   <radialGradient id="topglow" cx=".5" cy="0" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
   <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/></filter>
   <linearGradient id="scanfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".18"/></linearGradient>
-</defs><svg x="0" y="0" width="600" height="300" overflow="hidden"><rect x="60" y="34" width="560" height="260" rx="12" fill="#070707" stroke="#333"/>
+</defs><rect width="600" height="420" rx="20" fill="#0a0d12"/><rect x="0" y="0" width="600" height="420" rx="20" fill="url(#cardFill)"/><rect x="0.5" y="0.5" width="599" height="419" rx="20" fill="none" stroke="url(#cardStroke)"/><rect width="600" height="420" rx="20" filter="url(#grain)" opacity=".5"/><svg x="0" y="0" width="600" height="300" overflow="hidden"><rect x="60" y="34" width="560" height="260" rx="12" fill="#070707" stroke="#333"/>
           <rect x="60" y="34" width="560" height="34" rx="12" fill="#111"/><rect x="60" y="56" width="560" height="12" fill="#111"/>
           <circle cx="80" cy="51" r="4" fill="#444"/><circle cx="94" cy="51" r="4" fill="#444"/><circle cx="108" cy="51" r="4" fill="#444"/>
           <rect x="140" y="41" width="300" height="20" rx="10" fill="#1b1b1b"/>
