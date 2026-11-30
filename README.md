@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-label-about-light.svg"><img src="assets/yg4-label-about-dark.svg" width="100%" alt="About me"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-about-light.svg"><img src="assets/yg4-about-dark.svg" width="100%" alt="I'm a Software Engineering student at the University of Guelph specializing in Artificial Intelligence with a minor in Accounting, and a strong background in AI and software development. My passion lies in software engineering: designing fast, reliable systems and AI-powered applications, and building solutions that bridge technology and business. Interested in Software Engineering and Data Analysis."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg5-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg5-about-light.svg"><img src="assets/yg5-about-dark.svg" width="100%" alt="I build fast, reliable software and AI-powered applications that hold up in the real world. Studying Software Engineering with an Accounting minor gives me an edge most engineers don't have: understanding the business behind the code, not just the code itself. Interested in Software Engineering and Data Analysis."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-label-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-label-work-light.svg"><img src="assets/yg4-label-work-dark.svg" width="100%" alt="Projects"></picture>
 
