@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420"><style>
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.8}}
+@keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(150px)}100%{transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.tw{animation:twinkle 3s ease-in-out infinite}
+.scan{animation:scan 3.2s ease-in-out infinite}
+.float{animation:float 5s ease-in-out infinite}
+</style><defs>
+  <linearGradient id="cardFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient>
+  <linearGradient id="cardStroke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#57606a" stop-opacity=".16"/><stop offset="1" stop-color="#57606a" stop-opacity=".04"/></linearGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1f4"/></linearGradient>
+  <linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient>
+  <linearGradient id="ctop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#7c7c7c"/></linearGradient>
+  <linearGradient id="cleft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#777"/><stop offset="1" stop-color="#222"/></linearGradient>
+  <linearGradient id="cright" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d3d3d"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+  <radialGradient id="orb" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#eef1f4"/><stop offset="1" stop-color="#e1e6eb"/></radialGradient>
+  <radialGradient id="topglow" cx=".5" cy="0" r=".75"><stop offset="0" stop-color="#57606a" stop-opacity=".10"/><stop offset="1" stop-color="#57606a" stop-opacity="0"/></radialGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .02 0"/></filter>
+  <linearGradient id="scanfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#57606a" stop-opacity="0"/><stop offset="1" stop-color="#57606a" stop-opacity=".18"/></linearGradient>
+</defs><rect width="600" height="420" rx="20" fill="#ffffff"/><svg x="0" y="0" width="600" height="300" overflow="hidden"><rect x="60" y="34" width="560" height="260" rx="12" fill="#ffffff" stroke="#c4ccd4"/>
+          <rect x="60" y="34" width="560" height="34" rx="12" fill="#f6f8fa"/><rect x="60" y="56" width="560" height="12" fill="#f6f8fa"/>
+          <circle cx="80" cy="51" r="4" fill="#c4ccd4"/><circle cx="94" cy="51" r="4" fill="#c4ccd4"/><circle cx="108" cy="51" r="4" fill="#c4ccd4"/>
+          <rect x="140" y="41" width="300" height="20" rx="10" fill="#eef1f4"/>
+          <text x="156" y="55" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#59636e">yashgandhiportfoliowebsite.ca</text>
+          <circle cx="140" cy="130" r="30" fill="url(#orb)" stroke="#c4ccd4"/>
+          <text x="140" y="136" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328">YG</text>
+          <rect x="188" y="110" width="200" height="14" rx="7" fill="#59636e"/>
+          <rect x="188" y="134" width="300" height="9" rx="4.5" fill="#d1d9e0"/>
+          <rect x="188" y="150" width="250" height="9" rx="4.5" fill="#d1d9e0"/>
+          <rect x="110" y="196" width="140" height="80" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+          <rect x="262" y="196" width="140" height="80" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+          <rect x="414" y="196" width="140" height="80" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+          <g transform="translate(476,90)"><rect width="66" height="26" rx="13" fill="#f6f8fa" stroke="#c4ccd4"/>
+          <circle class="pulse" cx="15" cy="13" r="4" fill="#1f2328"/>
+          <text x="26" y="17.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#24292f">LIVE</text></g></svg><line x1="24" x2="576" y1="300" y2="300" stroke="#d8dee4"/><text x="28" y="338" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1f2328">Personal Portfolio</text><text x="28" y="364" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e">My portfolio site: software engineering projects,</text><text x="28" y="382" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e">data and AI work, skills and experience in one place.</text><rect x="482" y="320" width="90" height="24" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="527.0" y="336" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#59636e">TypeScript</text><text x="572" y="382" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#24292f">Open ↗</text></svg>
