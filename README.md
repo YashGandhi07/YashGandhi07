@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://yashgandhiportfoliowebsite.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-btn-portfolio-light.svg"><img src="assets/yg4-btn-portfolio-dark.svg" height="44" alt="Portfolio"></picture></a>
   <a href="https://www.linkedin.com/in/yash-gandhi-796ba9332/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-btn-linkedin-light.svg"><img src="assets/yg4-btn-linkedin-dark.svg" height="44" alt="LinkedIn"></picture></a>
-  <a href="mailto:ygandhi@uoguelph.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-btn-email-light.svg"><img src="assets/yg4-btn-email-dark.svg" height="44" alt="Email"></picture></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ygandhi@uoguelph.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-btn-email-light.svg"><img src="assets/yg4-btn-email-dark.svg" height="44" alt="Email"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-label-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-label-about-light.svg"><img src="assets/yg4-label-about-dark.svg" width="100%" alt="About me"></picture>
