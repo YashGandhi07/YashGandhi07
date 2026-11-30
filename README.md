@@ -18,10 +18,6 @@
   <a href="https://yashgandhiportfoliowebsite.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-proj-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-proj-portfolio-light.svg"><img src="assets/yg4-proj-portfolio-dark.svg" width="49%" alt="Personal portfolio website, live. TypeScript."></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-label-act-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-label-act-light.svg"><img src="assets/yg4-label-act-dark.svg" width="100%" alt="Activities and certifications"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-activities-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-activities-light.svg"><img src="assets/yg4-activities-dark.svg" width="100%" alt="UofG Robotics Team: obstacle-detection software for a Mars rover. Google Developer Student Club. Certifications: Google Data Analytics, Meta Front-End Developer, Anthropic AI Fluency."></picture>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-label-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-label-stack-light.svg"><img src="assets/yg4-label-stack-dark.svg" width="100%" alt="Tools I use"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/yg4-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/yg4-toolbox-light.svg"><img src="assets/yg4-toolbox-dark.svg" width="100%" alt="Skills"></picture>
