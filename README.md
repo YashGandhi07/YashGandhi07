@@ -31,7 +31,7 @@
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/lyra-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="motion/lyra-d-still.webp"
 ><source media="(max-width: 767px)" srcset="motion/lyra-m.webp"
-><img src="motion/lyra-d.webp" width="100%" align="top" alt="LYRA: Apple-native, privacy-first personal AI assistant. Speech input, local processing, voice output. Task actions are simulated today. View project."></picture></a><a href="https://github.com/YashGandhi07/face-access-control"
+><img src="motion/lyra-d.webp" width="100%" align="top" alt="LYRA: Apple-native, privacy-first personal AI assistant. Two phones showing the LYRA app design. Task actions are simulated today. View project."></picture></a><a href="https://github.com/YashGandhi07/face-access-control"
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/face-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="motion/face-d-still.webp"
