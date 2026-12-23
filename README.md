@@ -18,10 +18,7 @@
 ><img src="motion/link-rest-d.webp" width="50.1738%" align="top" alt=""></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/about-m.webp"
-><img src="motion/about-d.webp" width="100%" align="top" alt="About me. Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a href="https://www.linkedin.com/in/yash-gandhi-796ba9332/"
-><picture
-><source media="(max-width: 767px)" srcset="motion/exp-m.webp"
-><img src="motion/exp-d.webp" width="100%" align="top" alt="Experience. Technical Career Coach, University of Guelph, Sep 2026 to present. Software Developer, VJDS International, Oct to Dec 2026. Software Systems Analyst Intern, ScarlettNova, May to Aug 2026. Front End Developer Intern, BizKol AI, May to Aug 2025. IT and Data Operations Co-op, Embit Solutions, Jan to Aug 2024."></picture></a><a href="https://github.com/YashGandhi07/?tab=repositories"
+><img src="motion/about-d.webp" width="100%" align="top" alt="About me. Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a href="https://github.com/YashGandhi07/?tab=repositories"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/work-m.webp"
 ><img src="motion/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/NORTHFLINT"
