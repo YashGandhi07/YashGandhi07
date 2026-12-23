@@ -47,7 +47,7 @@
 ><img src="motion/mac-d.webp" width="100%" align="top" alt="Personal Portfolio: full-stack engineering portfolio. Open the website."></picture></a><a href="https://github.com/YashGandhi07/?tab=repositories"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/stack-m.webp"
-><img src="motion/stack-d.webp" width="100%" align="top" alt="Technical stack. C/C++, Python, Java, TypeScript, JavaScript, Swift, SQL, Bash, HTML/CSS. React, Next.js, React Native, NestJS, FastAPI, Spring Boot. PyTorch, ONNX Runtime, NumPy, Pandas. AWS, PostgreSQL, MySQL, MongoDB. Git, GitHub Actions, Docker, Linux, CMake. Excel, QuickBooks, SAP, Oracle NetSuite, Power BI."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
+><img src="motion/stack-d.webp" width="100%" align="top" alt="Technical stack. C/C++, Python, Java, TypeScript, JavaScript, Swift, SQL, Bash, HTML/CSS. React, Next.js, React Native, NestJS, FastAPI, Spring Boot. PyTorch, ONNX Runtime, NumPy, Pandas. AWS, PostgreSQL, MySQL, MongoDB. Git, GitHub Actions, Docker, Linux, CMake. Excel, QuickBooks, SAP, Oracle NetSuite, Power BI."></picture></a><a href="mailto:ygandhi@uoguelph.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/foot-m.webp"
-><img src="motion/foot-d.webp" width="100%" align="top" alt="Yash Gandhi. Software Engineering and AI, University of Guelph. Toronto, Canada. Python, C/C++, Java, TypeScript, JavaScript, Swift, SQL, React, Next.js, React Native, NestJS, FastAPI, Spring Boot, PyTorch, ONNX Runtime, AWS, PostgreSQL, MongoDB, Docker, Linux, GitHub Actions, CMake."></picture></a></p>
+><img src="motion/foot-d.webp" width="100%" align="top" alt="Always open to new projects and fresh ideas. Let's build something. Email me."></picture></a></p>
