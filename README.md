@@ -32,7 +32,10 @@
 ><img src="profile/blank-link-rest-d.webp" width="20%" align="top" alt=""></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="profile/about-m.webp"
-><img src="profile/about-d.webp" width="100%" align="top" alt="About me. I'm a Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. I'm passionate about building reliable software, intelligent applications and performance-focused systems that solve real-world problems. Degree: Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a href="https://github.com/YashGandhi07/?tab=repositories"
+><img src="profile/about-d.webp" width="100%" align="top" alt="About me. I'm a Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. I'm passionate about building reliable software, intelligent applications and performance-focused systems that solve real-world problems. Degree: Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a href="https://www.linkedin.com/in/yash-gandhi-796ba9332/"
+><picture
+><source media="(max-width: 767px)" srcset="profile/exp-m.webp"
+><img src="profile/exp-d.webp" width="100%" align="top" alt="Experience. Technical Career Coach, University of Guelph, Sep 2026 to present. Software Developer, VJDS International, Oct to Dec 2026. Software Systems Analyst Intern, ScarlettNova, May to Aug 2026. Front End Developer Intern, BizKol AI, May to Aug 2025. IT and Data Operations Co-op, Embit Solutions, Jan to Aug 2024."></picture></a><a href="https://github.com/YashGandhi07/?tab=repositories"
 ><picture
 ><source media="(max-width: 767px)" srcset="profile/work-m.webp"
 ><img src="profile/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/NORTHFLINT"
@@ -50,7 +53,7 @@
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="profile/face-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="profile/face-d-still.webp"
 ><source media="(max-width: 767px)" srcset="profile/face-m.webp"
-><img src="profile/face-d.webp" width="100%" align="top" alt="Face Access Control: real-time facial recognition. Detection, liveness, embedding and match, about 44 ms per face. At the deployed threshold, 0% false accepts over 112 probes and 33.3% false rejects, 2 of 6 probes. View project."></picture></a><a href="https://github.com/YashGandhi07/Stock-Direction-Predictor"
+><img src="profile/face-d.webp" width="100%" align="top" alt="Face Access Control: real-time facial recognition. Detection, liveness, embedding and match, about 44 ms per face. 0 of 112 unenrolled faces accepted at the deployed threshold. View project."></picture></a><a href="https://github.com/YashGandhi07/Stock-Direction-Predictor"
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="profile/stock-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="profile/stock-d-still.webp"
@@ -66,3 +69,5 @@
 ><img src="profile/stack-d.webp" width="100%" align="top" alt="Technical stack. Languages: C/C++, Python, Java, TypeScript, JavaScript, Swift, SQL, Bash, HTML/CSS. Frameworks: React, Next.js, React Native, NestJS, FastAPI, Spring Boot. AI and machine learning: PyTorch, ONNX Runtime, NumPy, Pandas. Cloud and databases: AWS (EC2, S3, Lambda), PostgreSQL, MySQL, MongoDB. Developer tools: Git, GitHub Actions, Docker, Linux, CMake. Business and accounting: Excel (Pivot Tables, VLOOKUP), QuickBooks, SAP, Oracle NetSuite, Power BI."></picture></a><picture
 ><source media="(max-width: 767px)" srcset="profile/cap-bottom-m.webp"
 ><img src="profile/cap-bottom-d.webp" width="100%" align="top" alt=""></picture></p>
+
+<p align="center"><sub><b>Yash Gandhi</b>, Software Engineering and AI at the University of Guelph. Toronto, Canada.<br>Python, C/C++, Java, TypeScript, JavaScript, Swift, SQL, React, Next.js, React Native, NestJS, FastAPI, Spring Boot, PyTorch, ONNX Runtime, AWS, PostgreSQL, MongoDB, Docker, Linux, GitHub Actions, CMake</sub></p>
