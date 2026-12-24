@@ -1,4 +1,4 @@
-<p align="center"><a href="https://yashgandhiportfoliowebsite.ca"
+<p align="center"><a
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/hero-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="motion/hero-d-still.webp"
@@ -12,13 +12,13 @@
 ><img src="motion/link-linkedin-d.webp" width="15.6431%" align="top" alt="LinkedIn"></picture></a><a href="mailto:ygandhi@uoguelph.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/link-email-m.webp"
-><img src="motion/link-email-d.webp" width="16.2225%" align="top" alt="Email"></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
+><img src="motion/link-email-d.webp" width="16.2225%" align="top" alt="Email"></picture></a><a
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/link-rest-m.webp"
-><img src="motion/link-rest-d.webp" width="50.1738%" align="top" alt=""></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
+><img src="motion/link-rest-d.webp" width="50.1738%" align="top" alt=""></picture></a><a
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/about-m.webp"
-><img src="motion/about-d.webp" width="100%" align="top" alt="About me. Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a href="https://github.com/YashGandhi07/?tab=repositories"
+><img src="motion/about-d.webp" width="100%" align="top" alt="About me. Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/work-m.webp"
 ><img src="motion/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/NORTHFLINT"
@@ -44,7 +44,7 @@
 ><img src="motion/stock-d.webp" width="100%" align="top" alt="Stock Direction Predictor: machine learning forecasting. Price paths are illustrative. View project."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/mac-m.webp"
-><img src="motion/mac-d.webp" width="100%" align="top" alt="Personal Portfolio: full-stack engineering portfolio. Open the website."></picture></a><a href="https://github.com/YashGandhi07/?tab=repositories"
+><img src="motion/mac-d.webp" width="100%" align="top" alt="Personal Portfolio: full-stack engineering portfolio. Open the website."></picture></a><a
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/stack-m.webp"
 ><img src="motion/stack-d.webp" width="100%" align="top" alt="Technical stack. C/C++, Python, Java, TypeScript, JavaScript, Swift, SQL, Bash, HTML/CSS. React, Next.js, React Native, NestJS, FastAPI, Spring Boot. PyTorch, ONNX Runtime, NumPy, Pandas. AWS, PostgreSQL, MySQL, MongoDB. Git, GitHub Actions, Docker, Linux, CMake. Excel, QuickBooks, SAP, Oracle NetSuite, Power BI."></picture></a><a href="mailto:ygandhi@uoguelph.ca"
