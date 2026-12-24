@@ -1,9 +1,9 @@
 <p align="center"><a
 ><picture
-><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/hero-m-still.webp"
-><source media="(prefers-reduced-motion: reduce)" srcset="motion/hero-d-still.webp"
-><source media="(max-width: 767px)" srcset="motion/hero-m.webp"
-><img src="motion/hero-d.webp" width="100%" align="top" alt="Yash Gandhi. Software Engineering / Artificial Intelligence, University of Guelph. Toronto skyline at night, with the CN Tower changing colour."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
+><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/skyline-m-still.webp"
+><source media="(prefers-reduced-motion: reduce)" srcset="motion/skyline-d-still.webp"
+><source media="(max-width: 767px)" srcset="motion/skyline-m.webp"
+><img src="motion/skyline-d.webp" width="100%" align="top" alt="Yash Gandhi. Software Engineering / Artificial Intelligence, University of Guelph. Toronto skyline at night, with the CN Tower changing colour."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/link-portfolio-m.webp"
 ><img src="motion/link-portfolio-d.webp" width="17.9606%" align="top" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/yash-gandhi-796ba9332/"
