@@ -3,7 +3,7 @@
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/hero-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="motion/hero-d-still.webp"
 ><source media="(max-width: 767px)" srcset="motion/hero-m.webp"
-><img src="motion/hero-d.webp" width="100%" align="top" alt="Yash Gandhi. Software Engineering / Artificial Intelligence, University of Guelph."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
+><img src="motion/hero-d.webp" width="100%" align="top" alt="Yash Gandhi. Software Engineering / Artificial Intelligence, University of Guelph. Toronto skyline at night, with the CN Tower changing colour."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/link-portfolio-m.webp"
 ><img src="motion/link-portfolio-d.webp" width="17.9606%" align="top" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/yash-gandhi-796ba9332/"
@@ -20,13 +20,16 @@
 ><source media="(max-width: 767px)" srcset="motion/about-m.webp"
 ><img src="motion/about-d.webp" width="100%" align="top" alt="About me. I'm a Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. My work spans intelligent systems, full-stack development, and performance engineering. I'm driven by complex problems and the challenge of turning ideas into reliable, practical software. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a
 ><picture
+><source media="(max-width: 767px)" srcset="motion/exp-m.webp"
+><img src="motion/exp-d.webp" width="100%" align="top" alt="Experience. Technical Career Coach, University of Guelph. Software Developer, VJDS International. Software Systems Analyst Intern, ScarlettNova. Front End Developer Intern, BizKol AI. IT &amp; Data Operations Co-op, Embit Solutions."></picture></a><a
+><picture
 ><source media="(max-width: 767px)" srcset="motion/work-m.webp"
 ><img src="motion/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/NORTHFLINT"
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/gpu-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="motion/gpu-d-still.webp"
 ><source media="(max-width: 767px)" srcset="motion/gpu-m.webp"
-><img src="motion/gpu-d.webp" width="100%" align="top" alt="NORTHFLINT: hardware intelligence and performance engineering. Exploded graphics card showing cooling fans, heatsink, heat pipes, GPU die, VRAM, PCB and power delivery. View project."></picture></a><a href="https://github.com/YashGandhi07/LYRA"
+><img src="motion/gpu-d.webp" width="100%" align="top" alt="NORTHFLINT: hardware intelligence and performance engineering. Two exploded models that separate and reassemble. CPU: heat spreader, thermal interface, silicon die, decoupling capacitors, package substrate, LGA contact pads and socket. GPU: cooling fans, fan shroud, heatsink fins, heat pipes, cold plate, thermal pads, GPU die, VRAM, VRM and capacitors, circuit board, PCIe power, PCIe connector, HDMI and DisplayPort, and backplate. View project."></picture></a><a href="https://github.com/YashGandhi07/LYRA"
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="motion/lyra-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="motion/lyra-d-still.webp"
