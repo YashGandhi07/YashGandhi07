@@ -18,7 +18,7 @@
 ><img src="motion/link-rest-d.webp" width="50.1738%" align="top" alt=""></picture></a><a
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/about-m.webp"
-><img src="motion/about-d.webp" width="100%" align="top" alt="About me. Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a
+><img src="motion/about-d.webp" width="100%" align="top" alt="About me. I'm a Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. My work spans intelligent systems, full-stack development, and performance engineering. I'm driven by complex problems and the challenge of turning ideas into reliable, practical software. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a
 ><picture
 ><source media="(max-width: 767px)" srcset="motion/work-m.webp"
 ><img src="motion/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/NORTHFLINT"
