@@ -21,27 +21,21 @@
 ><img src="images/about-d.webp" width="100%" align="top" alt="About me. I'm a Software Engineering student at the University of Guelph, specializing in Artificial Intelligence with a minor in Accounting. My work spans intelligent systems, full-stack development, and performance engineering. I'm driven by complex problems and the challenge of turning ideas into reliable, practical software. Honours Bachelor of Computing (Co-op). Based in Toronto, Canada."></picture></a><a
 ><picture
 ><source media="(max-width: 767px)" srcset="images/work-m.webp"
-><img src="images/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/Hardware-Intelligence-Platform"
+><img src="images/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/Distributed-Database-Integrity-Engine"
+><picture
+><source media="(max-width: 767px)" srcset="images/integrity-m.webp"
+><img src="images/integrity-d.webp" width="100%" align="top" alt="Distributed Database Integrity Engine: real-time integrity verification for distributed data. Maintains consistency across replicated database nodes with cryptographic checksums and automatic quarantine of corrupted data blocks. View project."></picture></a><a href="https://github.com/YashGandhi07/Secure-Cloud-Synchronization-Platform"
+><picture
+><source media="(max-width: 767px)" srcset="images/cloud-m.webp"
+><img src="images/cloud-d.webp" width="100%" align="top" alt="Secure Cloud Synchronization Platform: end-to-end encrypted sync across devices. Synchronizes documents and data in real time with encryption, conflict resolution and multi-device consistency. View project."></picture></a><a href="https://github.com/YashGandhi07/AI-Driven-Personal-Management-Platform"
+><picture
+><source media="(max-width: 767px)" srcset="images/avenure-m.webp"
+><img src="images/avenure-d.webp" width="100%" align="top" alt="AI-Driven Personal Management Platform: AI-powered planning for daily life, work, and wellness. Unifies scheduling, tasks, health and habits with context-aware assistance and personalized recommendations. View project."></picture></a><a href="https://github.com/YashGandhi07/Hardware-Intelligence-Platform"
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/gpu-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="images/gpu-d-still.webp"
 ><source media="(max-width: 767px)" srcset="images/gpu-m.webp"
-><img src="images/gpu-d.webp" width="100%" align="top" alt="NORTHFLINT: hardware intelligence and performance engineering. Two exploded models that separate and reassemble. CPU: heat spreader, thermal interface, silicon die, decoupling capacitors, package substrate, LGA contact pads and socket. GPU: cooling fans, fan shroud, heatsink fins, heat pipes, cold plate, thermal pads, GPU die, VRAM, VRM and capacitors, circuit board, PCIe power, PCIe connector, HDMI and DisplayPort, and backplate. View project."></picture></a><a href="https://github.com/YashGandhi07/LYRA"
-><picture
-><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/lyra-phones-m-still.webp"
-><source media="(prefers-reduced-motion: reduce)" srcset="images/lyra-phones-d-still.webp"
-><source media="(max-width: 767px)" srcset="images/lyra-phones-m.webp"
-><img src="images/lyra-phones-d.webp" width="100%" align="top" alt="LYRA: Apple-native, privacy-first personal AI assistant. On-device assistant for iPhone and Mac: voice, daily briefings, automations, insights, health and wallet. No external AI services. View project."></picture></a><a href="https://github.com/YashGandhi07/face-access-control"
-><picture
-><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/face-m-still.webp"
-><source media="(prefers-reduced-motion: reduce)" srcset="images/face-d-still.webp"
-><source media="(max-width: 767px)" srcset="images/face-m.webp"
-><img src="images/face-d.webp" width="100%" align="top" alt="Face Access Control: real-time facial recognition. Detection, liveness, embedding, match. View project."></picture></a><a href="https://github.com/YashGandhi07/Stock-Direction-Predictor"
-><picture
-><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/stock-m-still.webp"
-><source media="(prefers-reduced-motion: reduce)" srcset="images/stock-d-still.webp"
-><source media="(max-width: 767px)" srcset="images/stock-m.webp"
-><img src="images/stock-d.webp" width="100%" align="top" alt="Stock Direction Predictor: machine learning forecasting. Price paths are illustrative. View project."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
+><img src="images/gpu-d.webp" width="100%" align="top" alt="NORTHFLINT: hardware intelligence and performance engineering. Two exploded models that separate and reassemble. CPU: heat spreader, thermal interface, silicon die, decoupling capacitors, package substrate, LGA contact pads and socket. GPU: cooling fans, fan shroud, heatsink fins, heat pipes, cold plate, thermal pads, GPU die, VRAM, VRM and capacitors, circuit board, PCIe power, PCIe connector, HDMI and DisplayPort, and backplate. View project."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="images/mac-m.webp"
 ><img src="images/mac-d.webp" width="100%" align="top" alt="Personal Portfolio: full-stack engineering portfolio. Open the website."></picture></a><a
