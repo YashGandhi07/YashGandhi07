@@ -28,8 +28,10 @@
 ><source media="(max-width: 767px)" srcset="images/integrity-3d-m.webp"
 ><img src="images/integrity-3d-d.webp" width="100%" align="top" alt="Distributed Database Integrity Engine: real-time integrity verification for distributed data. Maintains consistency across replicated database nodes with cryptographic checksums and automatic quarantine of corrupted data blocks. View project."></picture></a><a href="https://github.com/YashGandhi07/Secure-Cloud-Synchronization-Platform"
 ><picture
-><source media="(max-width: 767px)" srcset="images/cloud-m.webp"
-><img src="images/cloud-d.webp" width="100%" align="top" alt="Secure Cloud Synchronization Platform: end-to-end encrypted sync across devices. Synchronizes documents and data in real time with encryption, conflict resolution and multi-device consistency. View project."></picture></a><a href="https://github.com/YashGandhi07/AI-Driven-Personal-Management-Platform"
+><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/cloud-3d-m-still.webp"
+><source media="(prefers-reduced-motion: reduce)" srcset="images/cloud-3d-d-still.webp"
+><source media="(max-width: 767px)" srcset="images/cloud-3d-m.webp"
+><img src="images/cloud-3d-d.webp" width="100%" align="top" alt="Secure Cloud Synchronization Platform: end-to-end encrypted sync across devices. Synchronizes documents and data in real time with encryption, conflict resolution and multi-device consistency. View project."></picture></a><a href="https://github.com/YashGandhi07/AI-Driven-Personal-Management-Platform"
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/avenure-3d-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="images/avenure-3d-d-still.webp"
