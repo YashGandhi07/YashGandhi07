@@ -36,12 +36,7 @@
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/avenure-3d-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="images/avenure-3d-d-still.webp"
 ><source media="(max-width: 767px)" srcset="images/avenure-3d-m.webp"
-><img src="images/avenure-3d-d.webp" width="100%" align="top" alt="AI-Driven Personal Management Platform: AI-powered planning for daily life, work, and wellness. Unifies scheduling, tasks, health and habits with context-aware assistance and personalized recommendations. View project."></picture></a><a href="https://github.com/YashGandhi07/Hardware-Intelligence-Platform"
-><picture
-><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/gpu-m-still.webp"
-><source media="(prefers-reduced-motion: reduce)" srcset="images/gpu-d-still.webp"
-><source media="(max-width: 767px)" srcset="images/gpu-m.webp"
-><img src="images/gpu-d.webp" width="100%" align="top" alt="NORTHFLINT: hardware intelligence and performance engineering. Two exploded models that separate and reassemble. CPU: heat spreader, thermal interface, silicon die, decoupling capacitors, package substrate, LGA contact pads and socket. GPU: cooling fans, fan shroud, heatsink fins, heat pipes, cold plate, thermal pads, GPU die, VRAM, VRM and capacitors, circuit board, PCIe power, PCIe connector, HDMI and DisplayPort, and backplate. View project."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
+><img src="images/avenure-3d-d.webp" width="100%" align="top" alt="AI-Driven Personal Management Platform: AI-powered planning for daily life, work, and wellness. Unifies scheduling, tasks, health and habits with context-aware assistance and personalized recommendations. View project."></picture></a><a href="https://yashgandhiportfoliowebsite.ca"
 ><picture
 ><source media="(max-width: 767px)" srcset="images/mac-m.webp"
 ><img src="images/mac-d.webp" width="100%" align="top" alt="Personal Portfolio: full-stack engineering portfolio. Open the website."></picture></a><a
