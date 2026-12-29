@@ -23,14 +23,18 @@
 ><source media="(max-width: 767px)" srcset="images/work-m.webp"
 ><img src="images/work-d.webp" width="100%" align="top" alt="Selected work"></picture></a><a href="https://github.com/YashGandhi07/Distributed-Database-Integrity-Engine"
 ><picture
-><source media="(max-width: 767px)" srcset="images/integrity-m.webp"
-><img src="images/integrity-d.webp" width="100%" align="top" alt="Distributed Database Integrity Engine: real-time integrity verification for distributed data. Maintains consistency across replicated database nodes with cryptographic checksums and automatic quarantine of corrupted data blocks. View project."></picture></a><a href="https://github.com/YashGandhi07/Secure-Cloud-Synchronization-Platform"
+><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/integrity-3d-m-still.webp"
+><source media="(prefers-reduced-motion: reduce)" srcset="images/integrity-3d-d-still.webp"
+><source media="(max-width: 767px)" srcset="images/integrity-3d-m.webp"
+><img src="images/integrity-3d-d.webp" width="100%" align="top" alt="Distributed Database Integrity Engine: real-time integrity verification for distributed data. Maintains consistency across replicated database nodes with cryptographic checksums and automatic quarantine of corrupted data blocks. View project."></picture></a><a href="https://github.com/YashGandhi07/Secure-Cloud-Synchronization-Platform"
 ><picture
 ><source media="(max-width: 767px)" srcset="images/cloud-m.webp"
 ><img src="images/cloud-d.webp" width="100%" align="top" alt="Secure Cloud Synchronization Platform: end-to-end encrypted sync across devices. Synchronizes documents and data in real time with encryption, conflict resolution and multi-device consistency. View project."></picture></a><a href="https://github.com/YashGandhi07/AI-Driven-Personal-Management-Platform"
 ><picture
-><source media="(max-width: 767px)" srcset="images/avenure-m.webp"
-><img src="images/avenure-d.webp" width="100%" align="top" alt="AI-Driven Personal Management Platform: AI-powered planning for daily life, work, and wellness. Unifies scheduling, tasks, health and habits with context-aware assistance and personalized recommendations. View project."></picture></a><a href="https://github.com/YashGandhi07/Hardware-Intelligence-Platform"
+><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/avenure-3d-m-still.webp"
+><source media="(prefers-reduced-motion: reduce)" srcset="images/avenure-3d-d-still.webp"
+><source media="(max-width: 767px)" srcset="images/avenure-3d-m.webp"
+><img src="images/avenure-3d-d.webp" width="100%" align="top" alt="AI-Driven Personal Management Platform: AI-powered planning for daily life, work, and wellness. Unifies scheduling, tasks, health and habits with context-aware assistance and personalized recommendations. View project."></picture></a><a href="https://github.com/YashGandhi07/Hardware-Intelligence-Platform"
 ><picture
 ><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="images/gpu-m-still.webp"
 ><source media="(prefers-reduced-motion: reduce)" srcset="images/gpu-d-still.webp"
